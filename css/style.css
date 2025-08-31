@@ -1,0 +1,345 @@
+* {
+  font-family: 'Trirong', serif;
+}
+
+body {
+  background-color: #0D1117;
+  margin: 0;
+  padding: 10px;
+  color: #F9FAFB;
+}
+
+/* Navbar Styles */
+.navbar {
+  margin: 0px 10px 20px 10px;
+  height: 90px;
+  padding: 10px 20px;
+  box-shadow: 0 3px 5px rgba(0, 0, 0, 0.5);
+}
+
+.navbar * {
+  color: white;
+  margin-bottom: 0;
+}
+
+.navbar h1 {
+  color: #2563EB;
+  font-size: 20px;
+  font-weight: bolder;
+  text-shadow: rgba(255, 255, 255, 0.2) 0px 0px 2px;
+}
+
+.navbar a {
+  color: #F9FAFB; 
+  font-size: 15px;
+  font-weight: bolder;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.navbar .nav-link.active {
+  color: #2563EB !important; 
+}
+
+.navbar a:visited {
+  color: #F9FAFB;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba(255, 255, 255, 1)' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+/* Home Page Styles */
+
+.homePage {
+  
+  text-align: center;
+}
+
+.hey {
+  font-size: 40px;
+  padding: 10px 0px 50px 0px;
+  font-weight: lighter;
+  color: white; 
+}
+
+.homePage p {
+  font-size: 25px;
+  color: white; /* Light gray for secondary text */
+  margin-top: 20px;
+  font-weight: lighter;
+  margin-bottom: 30px;
+}
+
+.logo {
+  padding-top: 10px;
+  font-size: 40px; /* Slightly smaller */
+  font-weight: 500; /* Medium weight */
+  color: #2563EB; /* Electric blue */
+  
+  text-shadow: rgba(255, 255, 255, 0.2) 0px 0px 2px;
+}
+
+.photoWrapper {
+  position: relative;
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  margin: 0 auto 30px auto;
+  aspect-ratio: 1 / 1; /* Maintains a square aspect ratio */
+  overflow: hidden;
+  border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.photoWrapper img {
+  width: 100%;
+  height: 300px;
+  padding-top: 30px;
+  padding-right: 30px;
+  
+  
+}
+
+.photoWrapper::before {
+  content: '';
+  position: absolute;
+  inset: -15px;
+  border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; /* Blob shape */
+  background: linear-gradient(135deg, #1E293B, #47395d); /* Dark gradient */
+  z-index: -1;
+  transition: transform 0.5s ease-in-out, opacity 0.3s ease-in-out; /* Smooth animation */
+}
+
+/* Hover Effect for Background Shape */
+.photoWrapper:hover::before {
+  transform: scale(1.1); /* Slightly enlarges the background shape */
+  opacity: 0.9; /* Adds a subtle glow effect */
+}
+
+@media (max-width: 992px) {
+  .homePage .photoWrapper {
+    margin-top: 40px; /* Adds space above the image on mobile */
+  }
+}
+
+/* About Page Styles */
+.about-section {
+  background-color: #161B22;
+  padding: 50px 10px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5); 
+  margin: 20px;
+  color: #D1D5DB; 
+  font-weight: lighter;
+  line-height: 1.6;
+}
+
+.about-section h2 {
+  color: #2563EB;
+  margin-bottom: 20px;
+  font-size: 50px;
+  font-weight: bolder;
+  text-shadow: rgba(255, 255, 255, 0.2) 0px 0px 4px;
+}
+.about-section p {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+.about-section img {
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  height: 250px;
+}
+.about-section img:hover {
+  transform: scale(1.05); /* Slight zoom-in effect */
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.5); /* Enhanced shadow on hover */
+}
+
+/* project Page Styles */
+
+.projects-section {
+  margin: 20px;
+}
+.projects-section h2 {
+  color: #2563EB;
+  margin-bottom: 20px;
+  font-size: 25px;
+  font-weight: lighter;
+  text-shadow: rgba(255, 255, 255, 0.2) 0px 0px 4px;
+}
+.card-group{
+  margin: 10px;
+  gap: 19px;
+}
+.card{
+  background-color: #c3c7ce;
+  color: black;
+  font-weight: 500;
+  transition: transform 0.3s, box-shadow 0.3s; /* Add smooth transition */
+}
+
+.card-title{
+  font-weight: 900;
+  color: #2563EB;
+}
+.card-link a{
+  color: white;
+  font-weight: 500;
+  text-decoration: none;
+
+}
+.card-link{
+  margin-bottom: 10px;
+  background-color: #605858;
+  padding: 5px;
+  margin-top: 20px;
+  width: fit-content;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+/*contact page styles*/
+.contact-container {
+  background: linear-gradient(135deg, #161B22, #1E293B); /* Dark gradient */
+  padding: 50px 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5); /* Subtle shadow */
+  margin: 20px;
+  color: #D1D5DB; /* Light gray text */
+  line-height: 1.6;
+}
+
+.contact-container h2 {
+  color: #2563EB; /* Electric blue for headings */
+  margin-bottom: 20px;
+  font-size: 40px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.contact-container p.lead {
+  text-align: center;
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #9CA3AF; /* Light gray for secondary text */
+}
+
+.contact-container h3 {
+  color: #9333EA; /* Soft purple for subheadings */
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.contact-container p {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+.contact-container form .form-control {
+  background-color: #0D1117; /* Matches the dark theme */
+  color: #F9FAFB; /* White text */
+  border: 1px solid #2563EB; /* Electric blue border */
+  border-radius: 5px;
+}
+
+.contact-container form .form-control:focus {
+  border-color: #9333EA; /* Soft purple on focus */
+  box-shadow: 0 0 5px rgba(147, 51, 234, 0.5); /* Purple glow */
+}
+
+.contact-container button {
+  background-color: #2563EB; /* Electric blue button */
+  color: #F9FAFB; /* White text */
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.contact-container button:hover {
+  background-color: #9333EA; /* Soft purple on hover */
+}
+.emailLink{
+  text-decoration: none;
+  cursor: pointer;
+  color: white;
+}
+
+/* footer styles */
+
+.footer {
+  background-color: #161B22; /* Dark background */
+  color: #D1D5DB; /* Light gray text */
+  text-align: center;
+}
+
+.footer p {
+  margin: 0;
+  font-size: 14px;
+  color: #9CA3AF; /* Subtle gray for copyright text */
+}
+
+.footer .social-media-links a {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  text-align: center;
+  border-radius: 50%;
+  background-color: #2563EB; /* Default blue background */
+  color: white;
+  font-size: 18px;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.footer .social-media-links a:hover {
+  transform: scale(1.1); /* Slight zoom on hover */
+  background-color: #9333EA; /* Purple hover effect */
+}
+
+.footer .social-media-links a.facebook {
+  background-color: #3b5998; /* Facebook blue */
+}
+
+.footer .social-media-links a.telegram {
+  background-color: #0088cc; /* Telegram blue */
+}
+
+.footer .social-media-links a.linkedin {
+  background-color: #0077B5; /* LinkedIn blue */
+}
+
+.footer .social-media-links a.github {
+  background-color: #333; /* GitHub black */
+}
+/* Responsive Adjustments */
+@media (min-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    height: auto;
+  }
+  .homePage{
+    margin-top: 50px; 
+  }
+
+  .detail{
+    padding-left: 80px;
+    padding-top: 50px;
+  }
+  .contact-form{
+    padding-right: 100px;
+    padding-top: 30px;
+  }
+  .about-section{
+    margin: 50px 100px 50px 100px;
+    padding: 90px;
+  }
+  .projects-section{
+    margin: 50px 100px 50px 100px;
+  }
+  .contact-container{
+    margin: 50px 100px 50px 100px;
+    padding: 90px;
+  }
+}
